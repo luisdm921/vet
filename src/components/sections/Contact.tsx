@@ -134,7 +134,11 @@ const Contact = () => {
                   key={index}
                   href={method.href}
                   target={method.href.startsWith("http") ? "_blank" : undefined}
-                  rel={method.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                  rel={
+                    method.href.startsWith("http")
+                      ? "noopener noreferrer"
+                      : undefined
+                  }
                   className={`group block p-6 rounded-3xl bg-gradient-to-br ${method.bg} border border-white/80 shadow-lg hover:shadow-2xl hover:shadow-primary-500/10 transition-all duration-300 hover:-translate-y-2 ${
                     isVisible
                       ? "opacity-100 translate-y-0"
@@ -198,7 +202,9 @@ const Contact = () => {
                   <div className="flex items-start gap-3 text-slate-600 mb-3">
                     <FaClock className="text-primary-500 mt-1 flex-shrink-0" />
                     <div>
-                      <p className="font-semibold text-sm">Horario de Consultas</p>
+                      <p className="font-semibold text-sm">
+                        Horario de Consultas
+                      </p>
                       <p className="text-sm">Lun - Vie: 8:00 - 20:00</p>
                       <p className="text-sm">Sábados: 9:00 - 15:00</p>
                       <p className="text-sm text-red-500 font-bold mt-1">
@@ -225,9 +231,7 @@ const Contact = () => {
         {/* CTA Banner */}
         <div
           className={`mt-16 max-w-5xl mx-auto transition-all duration-700 delay-700 ${
-            isVisible
-              ? "opacity-100 translate-y-0"
-              : "opacity-0 translate-y-10"
+            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
           <div className="relative bg-gradient-to-r from-primary-500 via-warm-500 to-primary-600 rounded-3xl p-10 md:p-14 text-center overflow-hidden shadow-2xl shadow-primary-500/20">

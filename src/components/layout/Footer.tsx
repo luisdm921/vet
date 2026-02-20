@@ -33,8 +33,16 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: FaFacebook, href: "https://facebook.com/FiroVet", label: "Facebook" },
-    { icon: FaInstagram, href: "https://instagram.com/firovet", label: "Instagram" },
+    {
+      icon: FaFacebook,
+      href: "https://facebook.com/FiroVet",
+      label: "Facebook",
+    },
+    {
+      icon: FaInstagram,
+      href: "https://instagram.com/firovet",
+      label: "Instagram",
+    },
     { icon: FaTiktok, href: "https://tiktok.com/@firovet", label: "TikTok" },
     { icon: FaWhatsapp, href: "https://wa.me/5255500300", label: "WhatsApp" },
   ];
@@ -171,9 +179,7 @@ const Footer = () => {
                   className="flex items-start gap-3 text-gray-300 hover:text-primary-400 transition-colors group"
                 >
                   <FaEnvelope className="text-primary-500 mt-1 group-hover:scale-110 transition-transform" />
-                  <span className="break-all">
-                    contacto@firovet.com
-                  </span>
+                  <span className="break-all">contacto@firovet.com</span>
                 </a>
               </li>
               <li className="flex items-start gap-3 text-gray-300">

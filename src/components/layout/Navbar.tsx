@@ -50,8 +50,8 @@ const Navbar = () => {
                   isScrolled ? "text-primary-500" : "text-white"
                 }`}
               >
-                <FaPaw className="text-3xl group-hover:scale-110 transition-transform group-hover:rotate-12" />
-                <span className="absolute -top-1 -right-1 w-2 h-2 bg-warm-400 rounded-full animate-heartbeat"></span>
+                <FaPaw className="text-3xl" />
+                <span className="absolute -top-1 -right-1 w-2 h-2 bg-warm-400 rounded-full"></span>
               </div>
               <div className="flex flex-col">
                 <span
@@ -122,51 +122,36 @@ const Navbar = () => {
         </div>
       </nav>
 
-      {/* Mobile Menu Overlay */}
-      <div
-        className={`lg:hidden fixed inset-0 bg-gradient-to-br from-primary-500 via-warm-500 to-primary-600 z-[55] transition-all duration-500 ${
-          isOpen
-            ? "opacity-100 pointer-events-auto"
-            : "opacity-0 pointer-events-none"
-        }`}
-      >
-        {/* Paw decorations */}
-        <div className="absolute inset-0 overflow-hidden opacity-10">
-          <FaPaw className="absolute top-20 left-8 text-8xl text-white rotate-12" />
-          <FaPaw className="absolute bottom-32 right-8 text-7xl text-white -rotate-12" />
-          <FaPaw className="absolute top-1/2 left-1/2 text-9xl text-white rotate-45" />
-        </div>
+      {/* Mobile Menu Overlay - Simplificado */}
+      {isOpen && (
+        <div className="lg:hidden fixed inset-0 bg-gradient-to-br from-primary-500 via-warm-500 to-primary-600 z-[55]">
+          {/* Paw decorations */}
+          <div className="absolute inset-0 overflow-hidden opacity-10">
+            <FaPaw className="absolute top-20 left-8 text-8xl text-white rotate-12" />
+            <FaPaw className="absolute bottom-32 right-8 text-7xl text-white -rotate-12" />
+          </div>
 
-        <div className="flex flex-col items-center justify-center h-full space-y-6 px-4 relative z-10">
-          {navLinks.map((link, index) => (
+          <div className="flex flex-col items-center justify-center h-full space-y-6 px-4 relative z-10">
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="text-white text-2xl font-bold hover:text-warm-200 transition-colors"
+                onClick={handleLinkClick}
+              >
+                {link.label}
+              </a>
+            ))}
             <a
-              key={link.href}
-              href={link.href}
-              className="text-white text-2xl font-bold transition-all hover:text-warm-200 hover:scale-110"
+              href="#contacto"
               onClick={handleLinkClick}
-              style={{
-                animation: isOpen
-                  ? `fadeInUp 0.5s ease-out ${index * 0.1}s both`
-                  : "none",
-              }}
+              className="mt-4 px-8 py-3 bg-white text-primary-600 rounded-full font-bold text-lg hover:bg-warm-100 transition-colors"
             >
-              {link.label}
+              🐾 Agendar Cita
             </a>
-          ))}
-          <a
-            href="#contacto"
-            onClick={handleLinkClick}
-            className="mt-4 px-8 py-3 bg-white text-primary-600 rounded-full font-bold text-lg transition-all hover:bg-warm-100 hover:scale-110"
-            style={{
-              animation: isOpen
-                ? `fadeInUp 0.5s ease-out ${navLinks.length * 0.1}s both`
-                : "none",
-            }}
-          >
-            🐾 Agendar Cita
-          </a>
+          </div>
         </div>
-      </div>
+      )}
     </>
   );
 };

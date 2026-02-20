@@ -1,12 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import {
-  FaHeartbeat,
-  FaAward,
-  FaPaw,
-  FaMicroscope,
-} from "react-icons/fa";
+import { FaHeartbeat, FaAward, FaPaw, FaMicroscope } from "react-icons/fa";
 
 const About = () => {
   const ref = useRef(null);
@@ -57,7 +52,11 @@ const About = () => {
   ];
 
   return (
-    <section id="nosotros" className="py-24 bg-white relative overflow-hidden" ref={ref}>
+    <section
+      id="nosotros"
+      className="py-24 bg-white relative overflow-hidden"
+      ref={ref}
+    >
       {/* Subtle paw background */}
       <div className="absolute inset-0 paw-bg opacity-50"></div>
 
@@ -90,11 +89,15 @@ const About = () => {
                 <div className="absolute -bottom-6 -right-6 md:right-4 bg-white rounded-2xl shadow-xl p-5 border border-primary-100 animate-float">
                   <div className="flex items-center gap-3">
                     <div className="w-14 h-14 rounded-full bg-gradient-to-br from-primary-500 to-warm-500 flex items-center justify-center">
-                      <span className="text-white text-2xl font-black">10+</span>
+                      <span className="text-white text-2xl font-black">
+                        10+
+                      </span>
                     </div>
                     <div>
                       <p className="font-bold text-slate-800">Años de</p>
-                      <p className="text-primary-600 font-semibold text-sm">Experiencia</p>
+                      <p className="text-primary-600 font-semibold text-sm">
+                        Experiencia
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -108,7 +111,9 @@ const About = () => {
                     <span className="text-3xl">🐾</span>
                     <div>
                       <p className="font-bold text-slate-800 text-sm">5,000+</p>
-                      <p className="text-secondary-600 font-semibold text-xs">Mascotas Felices</p>
+                      <p className="text-secondary-600 font-semibold text-xs">
+                        Mascotas Felices
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -142,15 +147,14 @@ const About = () => {
 
               <p className="text-lg text-slate-600 mb-5 leading-relaxed">
                 Con más de 10 años dedicados al cuidado animal, fundamos{" "}
-                <strong className="text-primary-600">Firo Vet</strong> con
-                la misión de ofrecer atención veterinaria de excelencia
-                combinada con un amor genuino por cada mascota que cruza
-                nuestras puertas.
+                <strong className="text-primary-600">Firo Vet</strong> con la
+                misión de ofrecer atención veterinaria de excelencia combinada
+                con un amor genuino por cada mascota que cruza nuestras puertas.
               </p>
 
               <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-                Creemos que cada mascota es un miembro más de la familia.
-                Por eso, nuestro equipo trata a cada paciente con la misma
+                Creemos que cada mascota es un miembro más de la familia. Por
+                eso, nuestro equipo trata a cada paciente con la misma
                 dedicación y cariño que daríamos a los nuestros. 💛
               </p>
 

@@ -152,10 +152,7 @@ const Testimonials = () => {
                 {/* Stars */}
                 <div className="flex gap-1 mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <FaStar
-                      key={i}
-                      className="text-warm-400 text-sm"
-                    />
+                    <FaStar key={i} className="text-warm-400 text-sm" />
                   ))}
                 </div>
 

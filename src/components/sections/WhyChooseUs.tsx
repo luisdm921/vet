@@ -15,37 +15,43 @@ const reasons = [
   {
     icon: FaHeartbeat,
     title: "Diagnóstico Preciso",
-    description: "Laboratorio propio con resultados el mismo día para actuar rápidamente.",
+    description:
+      "Laboratorio propio con resultados el mismo día para actuar rápidamente.",
     emoji: "🔬",
   },
   {
     icon: FaShieldAlt,
     title: "Seguridad Garantizada",
-    description: "Protocolos estrictos de higiene y bioseguridad en cada procedimiento.",
+    description:
+      "Protocolos estrictos de higiene y bioseguridad en cada procedimiento.",
     emoji: "🛡️",
   },
   {
     icon: FaHome,
     title: "Ambiente Amigable",
-    description: "Instalaciones diseñadas para que tu mascota se sienta como en casa.",
+    description:
+      "Instalaciones diseñadas para que tu mascota se sienta como en casa.",
     emoji: "🏠",
   },
   {
     icon: FaMedal,
     title: "Precios Justos",
-    description: "Planes de pago y paquetes de salud accesibles para todas las familias.",
+    description:
+      "Planes de pago y paquetes de salud accesibles para todas las familias.",
     emoji: "💰",
   },
   {
     icon: FaLeaf,
     title: "Medicina Natural",
-    description: "Combinamos medicina tradicional con terapias alternativas y naturales.",
+    description:
+      "Combinamos medicina tradicional con terapias alternativas y naturales.",
     emoji: "🌿",
   },
   {
     icon: FaSmile,
     title: "Seguimiento Post-Consulta",
-    description: "Hacemos seguimiento de cada caso para asegurar la recuperación total.",
+    description:
+      "Hacemos seguimiento de cada caso para asegurar la recuperación total.",
     emoji: "📋",
   },
 ];
@@ -72,10 +78,7 @@ const WhyChooseUs = () => {
   }, []);
 
   return (
-    <section
-      className="py-24 relative overflow-hidden"
-      ref={ref}
-    >
+    <section className="py-24 relative overflow-hidden" ref={ref}>
       {/* Full gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900"></div>
 

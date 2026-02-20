@@ -142,11 +142,15 @@ const Team = () => {
                 <div className="p-7">
                   {/* Avatar area */}
                   <div className="relative mb-6">
-                    <div className={`w-24 h-24 mx-auto rounded-3xl bg-gradient-to-br ${member.bgColor} flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300`}>
+                    <div
+                      className={`w-24 h-24 mx-auto rounded-3xl bg-gradient-to-br ${member.bgColor} flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300`}
+                    >
                       <span className="text-5xl">{member.emoji}</span>
                     </div>
                     {/* Paw badge */}
-                    <div className={`absolute -bottom-2 left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-gradient-to-br ${member.color} flex items-center justify-center shadow-md`}>
+                    <div
+                      className={`absolute -bottom-2 left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-gradient-to-br ${member.color} flex items-center justify-center shadow-md`}
+                    >
                       <FaPaw className="text-white text-xs" />
                     </div>
                   </div>
@@ -156,7 +160,9 @@ const Team = () => {
                     <h3 className="text-lg font-extrabold text-slate-800 mb-1">
                       {member.name}
                     </h3>
-                    <p className={`text-sm font-bold bg-gradient-to-r ${member.color} bg-clip-text text-transparent mb-3`}>
+                    <p
+                      className={`text-sm font-bold bg-gradient-to-r ${member.color} bg-clip-text text-transparent mb-3`}
+                    >
                       {member.role}
                     </p>
                     <p className="text-sm text-slate-600 font-medium mb-4">

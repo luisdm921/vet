@@ -36,7 +36,12 @@ const petTypes = [
     icon: FaKiwiBird,
     name: "Aves",
     description: "Cuidado especializado para aves domésticas y ornamentales.",
-    specialties: ["Diagnóstico", "Nutrición aviar", "Corte de plumas", "Revisiones"],
+    specialties: [
+      "Diagnóstico",
+      "Nutrición aviar",
+      "Corte de plumas",
+      "Revisiones",
+    ],
     gradient: "from-warm-500 to-primary-400",
     bg: "from-warm-50 to-primary-50",
   },
@@ -64,10 +69,7 @@ const PetTypes = () => {
   }, []);
 
   return (
-    <section
-      className="py-24 bg-white relative overflow-hidden"
-      ref={ref}
-    >
+    <section className="py-24 bg-white relative overflow-hidden" ref={ref}>
       {/* Background decoration */}
       <div className="absolute inset-0 paw-bg opacity-30"></div>
 
@@ -125,7 +127,9 @@ const PetTypes = () => {
             >
               <div className="relative h-full bg-white rounded-3xl shadow-xl hover:shadow-2xl hover:shadow-primary-500/10 transition-all duration-300 hover:-translate-y-3 overflow-hidden border border-slate-100">
                 {/* Top gradient */}
-                <div className={`h-32 bg-gradient-to-br ${pet.bg} flex items-center justify-center relative overflow-hidden`}>
+                <div
+                  className={`h-32 bg-gradient-to-br ${pet.bg} flex items-center justify-center relative overflow-hidden`}
+                >
                   <div className="text-7xl group-hover:scale-125 group-hover:-rotate-6 transition-all duration-300">
                     {pet.emoji}
                   </div>
@@ -136,7 +140,9 @@ const PetTypes = () => {
                 </div>
 
                 <div className="p-6">
-                  <h3 className={`text-xl font-extrabold mb-2 bg-gradient-to-r ${pet.gradient} bg-clip-text text-transparent`}>
+                  <h3
+                    className={`text-xl font-extrabold mb-2 bg-gradient-to-r ${pet.gradient} bg-clip-text text-transparent`}
+                  >
                     {pet.name}
                   </h3>
                   <p className="text-slate-600 text-sm mb-4 leading-relaxed">
